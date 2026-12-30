@@ -6,6 +6,16 @@
 
 > 本仓库是公开代码镜像：**不包含**生产密钥、账号、Cookie、Token、运行时 SQLite 数据库、导师/院校/评价等运营数据，也不包含任何私有测试夹具。原始开发仓库与公开代码仓库分离维护。
 
+## 宣传视频
+
+[![研途智策 UI 交互动画宣发视频预览](docs/images/promo-ui-motion-preview.gif)](https://raw.githubusercontent.com/BoW-R/YanTu-AI/main/frontend/public/media/promo/%E7%A0%94%E9%80%94%E6%99%BA%E7%AD%96_UI%E4%BA%A4%E4%BA%92%E5%8A%A8%E7%94%BB%E5%AE%A3%E5%8F%91_1080P.mp4)
+
+> GitHub README 直接展示由 1080P 成片剪辑的动图预览；点击预览图打开完整 45 秒视频。客户端首页内嵌完整 `<video>` 播放器，使用封面作为 poster，点击后按需加载 1080P 视频。
+
+- 完整视频：`frontend/public/media/promo/研途智策_UI交互动画宣发_1080P.mp4`
+- 封面：`frontend/public/media/promo/研途智策_UI交互动画宣发_封面.jpg`
+- 制作说明：[docs/promo_video/UI交互动画宣发版说明.md](docs/promo_video/UI交互动画宣发版说明.md)
+
 ## 核心功能
 
 ### 学生客户端
@@ -166,16 +176,6 @@ npm run dev
 
 详细数据格式见 [docs/DATA_MODEL.md](docs/DATA_MODEL.md)。
 
-## 宣传视频
-
-首页嵌入的宣发视频为：
-
-- 视频：[研途智策_UI交互动画宣发_1080P.mp4](frontend/public/media/promo/研途智策_UI交互动画宣发_1080P.mp4)
-- 封面：[研途智策_UI交互动画宣发_封面.jpg](frontend/public/media/promo/研途智策_UI交互动画宣发_封面.jpg)
-- 说明：[docs/promo_video/UI交互动画宣发版说明.md](docs/promo_video/UI交互动画宣发版说明.md)
-
-视频规格：1920×1080、16:9、30 fps、45 秒、H.264 + AAC。客户端首页使用封面作为 `poster`，默认 `preload=metadata`，用户点击播放后才加载视频体积；不自动播放。
-
 ## 主要 API 分组
 
 - 客户端：`/api/auth/*`、`/api/home`、`/api/profile`、`/api/services/*`、`/api/chat/*`
@@ -193,6 +193,7 @@ npm run dev
 - [系统架构说明](docs/ARCHITECTURE.md)
 - [数据模型与自备数据](docs/DATA_MODEL.md)
 - [宣传视频说明](docs/promo_video/README.md)
+- [使用说明截图目录](docs/images/)
 - [UI 交互动画宣发版说明](docs/promo_video/UI交互动画宣发版说明.md)
 
 ## 安全

@@ -5,6 +5,7 @@
 - 视频：[../../frontend/public/media/promo/研途智策_UI交互动画宣发_1080P.mp4](../../frontend/public/media/promo/研途智策_UI交互动画宣发_1080P.mp4)
 - 封面：[../../frontend/public/media/promo/研途智策_UI交互动画宣发_封面.jpg](../../frontend/public/media/promo/研途智策_UI交互动画宣发_封面.jpg)
 - 制作说明：[UI交互动画宣发版说明.md](UI交互动画宣发版说明.md)
+- README 预览动图：[docs/images/promo-ui-motion-preview.gif](../../docs/images/promo-ui-motion-preview.gif)
 
 ## 成片规格
 
