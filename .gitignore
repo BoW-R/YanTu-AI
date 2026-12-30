@@ -1,0 +1,35 @@
+# 环境与密钥：只提交示例文件
+.env
+.env.*
+!.env.example
+secrets/
+
+# 本地数据库、导入、缓存与备份：都不进入公开仓库
+data/*
+!data/README.md
+backend/data/
+backups/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# 编辑器与系统
+.DS_Store
+*.swp

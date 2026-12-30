@@ -1,0 +1,12 @@
+# 后端构建忽略项：减小构建上下文并避免把本地产物打入镜像
+# 本地 Python 虚拟环境
+.venv
+# Python 字节码缓存与编译产物
+__pycache__
+*.pyc
+# pytest 缓存
+.pytest_cache
+# 测试与冒烟脚本不进入运行镜像
+tests
+# 本地 SQLite 数据库文件
+*.db

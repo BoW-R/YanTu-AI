@@ -1,0 +1,31 @@
+name: yantu
+
+services:
+  api:
+    build: ./backend
+    image: yantu-api:latest
+    env_file: .env
+    environment:
+      DATABASE_URL: sqlite:////app/data/yantu.db
+      KNOWLEDGE_DIR: /app/data/knowledge
+    volumes:
+      - ./data:/app/data
+    expose:
+      - "8000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  web:
+    build: ./frontend
+    image: yantu-web:latest
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "${HTTP_PORT:-8080}:80"
+    restart: unless-stopped
