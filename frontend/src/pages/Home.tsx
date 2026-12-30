@@ -6,6 +6,16 @@ import type { HomeData, QuickPrompt } from '../api/types';
 import Icon, { entryIconName } from '../components/Icon';
 
 const WELCOME_BREAK = '你好，我是研途智策。';
+const PROMO_VIDEO_FILE = '研途智策_UI交互动画宣发_1080P.mp4';
+const PROMO_COVER_FILE = '研途智策_UI交互动画宣发_封面.jpg';
+
+function promoMediaUrl(filename: string): string {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+  return `${base}/media/promo/${encodeURIComponent(filename)}`;
+}
+
+const PROMO_VIDEO_SRC = promoMediaUrl(PROMO_VIDEO_FILE);
+const PROMO_COVER_SRC = promoMediaUrl(PROMO_COVER_FILE);
 
 /** 将欢迎语在固定问候语后拆为两行；没有该前缀时保留完整文本。 */
 function splitWelcome(text: string): { first: string; rest: string } {
@@ -104,6 +114,33 @@ export default function Home() {
               覆盖保研背景评估、苏大推免政策咨询、院校定位、夏令营/预推免查询、导师匹配与套磁邮件草稿，并持续记录你的保研准备进度。
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="section home-promo-section" aria-labelledby="home-promo-title">
+        <div className="section-head">
+          <div>
+            <h2 id="home-promo-title">研途智策 · UI 交互动画</h2>
+            <p className="muted">45 秒快速了解从背景评估到套磁辅导的完整保研规划体验。</p>
+          </div>
+          <span className="home-promo-badge">1080P · 45 秒</span>
+        </div>
+        <div className="home-promo-frame">
+          <video
+            className="home-promo-video"
+            controls
+            preload="metadata"
+            poster={PROMO_COVER_SRC}
+            playsInline
+            aria-label="研途智策 UI 交互动画宣发视频"
+          >
+            <source src={PROMO_VIDEO_SRC} type="video/mp4" />
+            您的浏览器暂不支持视频播放，请使用下方“打开原始视频”链接观看。
+          </video>
+        </div>
+        <div className="home-promo-foot">
+          <span>研途智策_UI交互动画宣发_1080P.mp4</span>
+          <a href={PROMO_VIDEO_SRC} target="_blank" rel="noopener noreferrer">打开原始视频</a>
         </div>
       </section>
 

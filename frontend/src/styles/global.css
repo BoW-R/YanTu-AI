@@ -9342,3 +9342,77 @@ body {
     padding: 16px;
   }
 }
+
+/* 首页宣发视频：poster 先展示封面，点击后按需加载 1080P 视频 */
+.home-promo-section .section-head {
+  align-items: flex-end;
+}
+
+.home-promo-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border: 1px solid rgba(20, 108, 86, 0.18);
+  border-radius: 999px;
+  background: #edf8f3;
+  color: #146c56;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.home-promo-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(99, 224, 184, 0.24);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 90% 4%, rgba(99, 224, 184, 0.18), transparent 35%),
+    linear-gradient(145deg, #061a15 0%, #0b352c 58%, #061a15 100%);
+  box-shadow: 0 18px 46px rgba(6, 40, 31, 0.18);
+}
+
+.home-promo-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #04120e;
+  object-fit: contain;
+}
+
+.home-promo-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-top: 10px;
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+
+.home-promo-foot span {
+  overflow-wrap: anywhere;
+  color: var(--muted);
+}
+
+.home-promo-foot a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .home-promo-section .section-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .home-promo-frame {
+    border-radius: 16px;
+  }
+
+  .home-promo-foot {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
