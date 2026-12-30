@@ -10,12 +10,6 @@
 
 [![研途智策 UI 交互动画宣发视频预览](docs/images/promo-ui-motion-preview.gif)](https://raw.githubusercontent.com/BoW-R/YanTu-AI/main/frontend/public/media/promo/%E7%A0%94%E9%80%94%E6%99%BA%E7%AD%96_UI%E4%BA%A4%E4%BA%92%E5%8A%A8%E7%94%BB%E5%AE%A3%E5%8F%91_1080P.mp4)
 
-> GitHub README 直接展示由 1080P 成片剪辑的动图预览；点击预览图打开完整 45 秒视频。客户端首页内嵌完整 `<video>` 播放器，使用封面作为 poster，点击后按需加载 1080P 视频。
-
-- 完整视频：`frontend/public/media/promo/研途智策_UI交互动画宣发_1080P.mp4`
-- 封面：`frontend/public/media/promo/研途智策_UI交互动画宣发_封面.jpg`
-- 制作说明：[docs/promo_video/UI交互动画宣发版说明.md](docs/promo_video/UI交互动画宣发版说明.md)
-
 ## 核心功能
 
 ### 学生客户端

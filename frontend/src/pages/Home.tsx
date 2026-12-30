@@ -129,18 +129,17 @@ export default function Home() {
           <video
             className="home-promo-video"
             controls
-            preload="metadata"
+            autoPlay
+            muted
+            loop
+            preload="auto"
             poster={PROMO_COVER_SRC}
             playsInline
             aria-label="研途智策 UI 交互动画宣发视频"
           >
             <source src={PROMO_VIDEO_SRC} type="video/mp4" />
-            您的浏览器暂不支持视频播放，请使用下方“打开原始视频”链接观看。
+            您的浏览器暂不支持视频播放。
           </video>
-        </div>
-        <div className="home-promo-foot">
-          <span>研途智策_UI交互动画宣发_1080P.mp4</span>
-          <a href={PROMO_VIDEO_SRC} target="_blank" rel="noopener noreferrer">打开原始视频</a>
         </div>
       </section>
 

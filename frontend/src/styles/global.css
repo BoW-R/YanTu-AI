@@ -9343,7 +9343,7 @@ body {
   }
 }
 
-/* 首页宣发视频：poster 先展示封面，点击后按需加载 1080P 视频 */
+/* 首页宣发视频：自动静音循环播放，poster 作为首帧封面 */
 .home-promo-section .section-head {
   align-items: flex-end;
 }
@@ -9380,27 +9380,6 @@ body {
   object-fit: contain;
 }
 
-.home-promo-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 16px;
-  margin-top: 10px;
-  color: var(--ink-soft);
-  font-size: 12px;
-}
-
-.home-promo-foot span {
-  overflow-wrap: anywhere;
-  color: var(--muted);
-}
-
-.home-promo-foot a {
-  color: var(--primary);
-  font-weight: 600;
-}
-
 @media (max-width: 720px) {
   .home-promo-section .section-head {
     align-items: flex-start;
@@ -9409,10 +9388,5 @@ body {
 
   .home-promo-frame {
     border-radius: 16px;
-  }
-
-  .home-promo-foot {
-    align-items: flex-start;
-    flex-direction: column;
   }
 }
